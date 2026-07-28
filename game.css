@@ -1,0 +1,31 @@
+body {
+      margin: 0;
+      height: 100vh;
+      background-color: rgb(255, 0, 0); 
+      display: flex;
+      flex-direction: column;   
+      justify-content: flex-end;
+      align-items: center;     
+    }
+    h1 {
+      color: black;
+      margin-bottom: 20px;
+    }
+    .bottom-box {
+      width: 700px;            
+      height: 400px;
+      background-color: black; 
+      margin-bottom: 20px; 
+      margin-top: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      position: relative;   
+    }
+    .PlayerY{
+      width: 50px;
+      height: 50px;
+      background-color: white;
+      position: absolute;
+      top: 180px;
+      left: 300px;
+    }
